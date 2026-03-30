@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Somma Massima</title>
+</head>
+<body>
+
+<h2>Trova due numeri con somma massima</h2>
+
+<input type="number" id="numero" placeholder="Inserisci un numero">
+<button onclick="calcola()">Calcola</button>
+
+<p id="risultato"></p>
+
+<script>
+function calcola() {
+let N = parseInt(document.getElementById("numero").value);
+
+let a = Math.floor(N / 2);
+let b = N - a;
+
+document.getElementById("risultato").innerHTML =
+"I due numeri sono: " + a + " e " + b;
+}
+</script>
+
+</body>
+</html>
